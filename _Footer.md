@@ -1,1 +1,1 @@
-The wiki for MJSPlot. Return to the [[index]].
+The wiki for MJSPlot. Return [[home]], read the [[FAQ]].
