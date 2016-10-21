@@ -28,7 +28,7 @@ In this mode, two touches over the graph draw a rectangle over the view to indic
 ## Running Fits
 
 ## Exporting Data
-
+You can export data in a variety of formats (code, CSV, tabbed, Matlab) for use in other applications using the export menu in the lower right corner. More detail on the [[Export Data]] page
 ## Creating Images
 
 ## Applying Data Transformations
